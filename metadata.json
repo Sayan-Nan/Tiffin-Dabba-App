@@ -1,0 +1,8 @@
+{
+  "name": "TiffinLedger",
+  "description": "Track daily homestyle tiffin meal deliveries, Sunday non-veg orders, skipped days, and generate accurate monthly bills in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
